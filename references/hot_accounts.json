@@ -1,0 +1,243 @@
+{
+  "meta": {
+    "update_time": "2024年12月",
+    "source": "综合新榜、清博指数、西瓜数据等平台"
+  },
+  "categories": {
+    "科技互联网": {
+      "accounts": [
+        {
+          "name": "差评",
+          "id": "differ321",
+          "fans": "800万+",
+          "desc": "科技测评、数码产品",
+          "hot_articles": "阿尔法狗、苹果发布会"
+        },
+        {
+          "name": "半佛仙人",
+          "id": "banfo",
+          "fans": "500万+",
+          "desc": "商业财经分析",
+          "hot_articles": "瑞幸咖啡、拼多多"
+        },
+        {
+          "name": "刘润",
+          "id": "runliu_pub",
+          "fans": "400万+",
+          "desc": "商业思维",
+          "hot_articles": "底层逻辑系列"
+        },
+        {
+          "name": "小道消息",
+          "id": "WebNotes",
+          "fans": "100万+",
+          "desc": "互联网观察",
+          "hot_articles": "互联网内幕"
+        },
+        {
+          "name": "36氪",
+          "id": "wow36kr",
+          "fans": "300万+",
+          "desc": "创业科技",
+          "hot_articles": "IPO报道"
+        }
+      ],
+      "爆款特征": "深度分析+犀利观点+故事化表达"
+    },
+    "情感生活": {
+      "accounts": [
+        {
+          "name": "洞见",
+          "id": "DJ00123987",
+          "fans": "2000万+",
+          "desc": "人生感悟",
+          "hot_articles": "三观系列"
+        },
+        {
+          "name": "十点读书",
+          "id": "duha",
+          "fans": "3000万+",
+          "desc": "情感美文",
+          "hot_articles": "夜读系列"
+        },
+        {
+          "name": "夜听",
+          "id": "yetingfm",
+          "fans": "1500万+",
+          "desc": "情感电台",
+          "hot_articles": "晚安系列"
+        },
+        {
+          "name": "视觉志",
+          "id": "iiidaily",
+          "fans": "800万+",
+          "desc": "视觉故事",
+          "hot_articles": "人物故事"
+        },
+        {
+          "name": "她刊",
+          "id": "iiiher",
+          "fans": "500万+",
+          "desc": "女性视角",
+          "hot_articles": "女性力量"
+        }
+      ],
+      "爆款特征": "情绪共鸣+金句扎心+故事代入"
+    },
+    "知识科普": {
+      "accounts": [
+        {
+          "name": "罗翔说刑法",
+          "id": "luoxiangshuoxingfa",
+          "fans": "2000万+",
+          "desc": "法律科普",
+          "hot_articles": "刑法课堂"
+        },
+        {
+          "name": "毕导",
+          "id": "bilibili_da",
+          "fans": "500万+",
+          "desc": "科学科普",
+          "hot_articles": "生活科学"
+        },
+        {
+          "name": "丁香医生",
+          "id": "DingXiangYiSheng",
+          "fans": "1500万+",
+          "desc": "健康科普",
+          "hot_articles": "辟谣系列"
+        },
+        {
+          "name": "混知",
+          "id": "henqin_stone",
+          "fans": "300万+",
+          "desc": "漫画历史",
+          "hot_articles": "历史漫画"
+        },
+        {
+          "name": "果壳",
+          "id": "Guokr42",
+          "fans": "400万+",
+          "desc": "科学知识",
+          "hot_articles": "科普文章"
+        }
+      ],
+      "爆款特征": "专业知识+通俗易懂+趣味性"
+    },
+    "财经商业": {
+      "accounts": [
+        {
+          "name": "吴晓波频道",
+          "id": "wuxiaobopd",
+          "fans": "600万+",
+          "desc": "财经思想",
+          "hot_articles": "年度经济"
+        },
+        {
+          "name": "进击波财经",
+          "id": "jinjubo",
+          "fans": "200万+",
+          "desc": "财经解读",
+          "hot_articles": "行业分析"
+        },
+        {
+          "name": "冯仑风马牛",
+          "id": "fengluntalk",
+          "fans": "300万+",
+          "desc": "商业观察",
+          "hot_articles": "企业家故事"
+        }
+      ],
+      "爆款特征": "深度洞察+数据支撑+案例丰富"
+    },
+    "娱乐文化": {
+      "accounts": [
+        {
+          "name": "毒舌电影",
+          "id": "dsmovie",
+          "fans": "800万+",
+          "desc": "电影评论",
+          "hot_articles": "影评系列"
+        },
+        {
+          "name": "柳飘飘了吗",
+          "id": "liupiaopiao",
+          "fans": "300万+",
+          "desc": "娱乐观察",
+          "hot_articles": "娱乐评论"
+        },
+        {
+          "name": " инс",
+          "id": "ins",
+          "fans": "500万+",
+          "desc": "时尚生活",
+          "hot_articles": "明星故事"
+        }
+      ],
+      "爆款特征": "热点跟进+独特视角+犀利点评"
+    },
+    "教育亲子": {
+      "accounts": [
+        {
+          "name": "爸妈营",
+          "id": "bamaying",
+          "fans": "500万+",
+          "desc": "亲子教育",
+          "hot_articles": "教育方法"
+        },
+        {
+          "name": "凯叔讲故事",
+          "id": "kaishujianggushi",
+          "fans": "1000万+",
+          "desc": "儿童故事",
+          "hot_articles": "故事系列"
+        },
+        {
+          "name": "少年商学院",
+          "id": "youthmba",
+          "fans": "200万+",
+          "desc": "青少年教育",
+          "hot_articles": "思维训练"
+        }
+      ],
+      "爆款特征": "痛点共鸣+实用干货+案例分享"
+    }
+  },
+  "爆款公式": {
+    "标题": {
+      "字数": "13-22字",
+      "技巧": [
+        "数字式（X个方法）",
+        "悬念式（真相是什么）",
+        "对比式（A vs B）",
+        "痛点式（为什么你总是）",
+        "情绪式（看完泪目）"
+      ]
+    },
+    "开头": {
+      "黄金3秒": [
+        "痛点切入",
+        "故事引入",
+        "数据震撼",
+        "悬念设置",
+        "身份认同"
+      ]
+    },
+    "结构": {
+      "常用模板": [
+        "递进式",
+        "清单式",
+        "对比式",
+        "故事+升华",
+        "SCQA"
+      ]
+    },
+    "结尾": {
+      "行动号召": [
+        "点赞转发",
+        "评论互动",
+        "关注收藏"
+      ]
+    }
+  }
+}
